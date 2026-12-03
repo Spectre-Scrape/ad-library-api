@@ -1,0 +1,82 @@
+[
+  {
+    "adId": "732489586",
+    "detailUrl": "https://www.linkedin.com/ad-library/detail/732489586",
+    "advertiserName": "Nike",
+    "advertiserProfileUrl": "https://www.linkedin.com/company/2029",
+    "payer": "Appcast, Inc",
+    "format": "Follow Company Ad",
+    "creativeType": "FOLLOW_COMPANY_V2",
+    "headline": null,
+    "copy": null,
+    "ctaText": null,
+    "destinationUrl": null,
+    "runStartDate": "2025-07-04",
+    "runEndDate": "2026-05-31",
+    "impressionsTotal": "500k-1M",
+    "impressionsByCountry": [
+      {
+        "country": "United States",
+        "share": 74
+      },
+      {
+        "country": "India",
+        "share": 21
+      },
+      {
+        "country": "China",
+        "share": 5
+      }
+    ],
+    "targeting": [
+      {
+        "category": "Location",
+        "includes": [
+          "Hilversum",
+          "Shanghai",
+          "China",
+          "Karnataka",
+          "India",
+          "Oregon",
+          "United States",
+          "Los Angeles Metropolitan Area"
+        ],
+        "excludes": [],
+        "targeted": null,
+        "excluded": null
+      },
+      {
+        "category": "Company",
+        "includes": [],
+        "excludes": [],
+        "targeted": true,
+        "excluded": true
+      },
+      {
+        "category": "Job",
+        "includes": [],
+        "excludes": [],
+        "targeted": true,
+        "excluded": false
+      }
+    ]
+  },
+  {
+    "adId": "1233093204",
+    "detailUrl": "https://www.linkedin.com/ad-library/detail/1233093204",
+    "advertiserName": "Rishi Gupta (Ex-Walmart, Nike)",
+    "advertiserProfileUrl": "https://www.linkedin.com/in/aiofficer",
+    "payer": "Rishi Gupta",
+    "format": "LinkedIn Article Ad",
+    "creativeType": "SPONSORED_UPDATE_LINKEDIN_ARTICLE",
+    "headline": null,
+    "copy": "Here is my PoV on \ud835\udde1\ud835\uddf2\ud835\ude01\ud835\uddf3\ud835\uddf9\ud835\uddf6\ud835\ude05'\ud835\ude00 \ud835\uddfe\ud835\ude02\ud835\uddf6\ud835\uddf2\ud835\ude01\ud835\uddf2\ud835\ude00\ud835\ude01 \ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddfa\ud835\uddfc\ud835\ude00\ud835\ude01 \ud835\uddf0\ud835\uddfc\ud835\uddfb\ud835\ude00\ud835\uddf2\ud835\uddfe\ud835\ude02\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\uddf6\ud835\uddee\ud835\uddf9 \ud835\uddd4\ud835\udddc \ud835\uddef\ud835\uddf2\ud835\ude01. \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\uddfd\ud835\uddff\ud835\uddfc\ud835\uddef\ud835\uddf9\ud835\uddf2\ud835\uddfa: \ud835\uddee\ud835\uddf9\ud835\uddf4\ud835\uddfc\ud835\uddff\ud835\uddf6\ud835\ude01\ud835\uddf5\ud835\uddfa\ud835\ude00 \ud835\uddf8\ud835\uddfb\ud835\uddfc\ud835\ude04 \ud835\ude04\ud835\uddf5\ud835\uddee\ud835\ude01 \ud835\ude06\ud835\uddfc\ud835\ude02 \ud835\ude04\ud835\uddee\ud835\ude01\ud835\uddf0\ud835\uddf5\ud835\uddf2\ud835\uddf1 \u2014 \ud835\uddfb\ud835\uddfc\ud835\ude01 \ud835\ude04\ud835\uddf5\ud835\uddee\ud835\ude01 \ud835\ude06\ud835\uddfc\ud835\ude02 \ud835\uddf3\ud835\uddf2\ud835\uddf2\ud835\uddf9 \ud835\uddf9\ud835\uddf6\ud835\uddf8\ud835\uddf2 \ud835\ude04\ud835\uddee\ud835\ude01\ud835\uddf0\ud835\uddf5\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\ude01\ud835\uddfc\ud835\uddfb\ud835\uddf6\ud835\uddf4\ud835\uddf5\ud835\ude01. \ud835\udde1\ud835\uddf2\ud835\ude01\ud835\uddf3\ud835\uddf9\ud835\uddf6\ud835\ude05 is building a Large Language Model #LLM trained entirely on #MemberBehavior to close that gap permanently. #StreamingAI #Netflix #AmazonPrime #EnterpriseAI #AIStrategy #AttentionEconomy #LLM Forbes Technology Council | World Economic Forum | Netflix | Prime Video & Amazon MGM Studios | The Walt Disney Company | ESPN | Paramount Pictures",
+    "ctaText": null,
+    "destinationUrl": null,
+    "runStartDate": null,
+    "runEndDate": null,
+    "impressionsTotal": null,
+    "impressionsByCountry": [],
+    "targeting": []
+  }
+]

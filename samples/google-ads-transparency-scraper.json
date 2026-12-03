@@ -1,0 +1,170 @@
+[
+  {
+    "advertiserId": "AR16735076323512287233",
+    "advertiserName": "Nike, Inc.",
+    "creativeId": "CR10998187394125004801",
+    "adFormat": "Image",
+    "firstShown": "2026-11-29T08:03:28.000Z",
+    "lastShown": "2026-12-03T11:44:11.000Z",
+    "daysShown": 4,
+    "landingDomain": "nike.com",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233/creative/CR10998187394125004801?region=US",
+    "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5712559295788392283",
+    "mediaUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/5712559295788392283",
+      "https://tpc.googlesyndication.com/archive/simgad/5942382283710853344"
+    ],
+    "regionsShown": [
+      {
+        "regionId": 2840,
+        "region": "United States",
+        "date": "2026-12-03"
+      }
+    ],
+    "region": "US"
+  },
+  {
+    "advertiserId": "AR03005330488370921473",
+    "advertiserName": "NIKE GLOBAL TRADING B.V. SINGAPORE BRANCH",
+    "creativeId": "CR12808325747848511489",
+    "adFormat": "Image",
+    "firstShown": "2023-11-10T04:57:32.000Z",
+    "lastShown": "2026-12-03T11:42:54.000Z",
+    "daysShown": 1119,
+    "landingDomain": "nike.com",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR03005330488370921473/creative/CR12808325747848511489?region=US",
+    "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5634130437455221141",
+    "mediaUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/5634130437455221141",
+      "https://tpc.googlesyndication.com/archive/simgad/16791884238634433184"
+    ],
+    "regionsShown": [
+      {
+        "regionId": 2300,
+        "region": "Greece",
+        "date": "2026-11-05"
+      },
+      {
+        "regionId": 2764,
+        "region": "Thailand",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2840,
+        "region": "United States",
+        "date": "2026-11-08"
+      },
+      {
+        "regionId": 2702,
+        "region": "Singapore",
+        "date": "2026-12-03"
+      },
+      {
+        "regionId": 2458,
+        "region": "Malaysia",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2620,
+        "region": "Portugal",
+        "date": "2026-10-30"
+      },
+      {
+        "regionId": 2360,
+        "region": "Indonesia",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2344,
+        "region": "Hong Kong",
+        "date": "2026-11-10"
+      },
+      {
+        "regionId": 2276,
+        "region": "Germany",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2156,
+        "region": "China",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2356,
+        "region": "India",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2380,
+        "region": "Italy",
+        "date": "2026-10-24"
+      },
+      {
+        "regionId": 2724,
+        "region": "Spain",
+        "date": "2026-11-01"
+      },
+      {
+        "regionId": 2250,
+        "region": "France",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2036,
+        "region": "Australia",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2056,
+        "region": "Belgium",
+        "date": "2026-11-02"
+      },
+      {
+        "regionId": 2608,
+        "region": "Philippines",
+        "date": "2026-11-10"
+      },
+      {
+        "regionId": 2578,
+        "region": "Norway",
+        "date": "2026-10-28"
+      },
+      {
+        "regionId": 2410,
+        "region": "South Korea",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2158,
+        "region": "Taiwan",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2191,
+        "region": "Croatia",
+        "date": "2026-10-29"
+      },
+      {
+        "regionId": 2528,
+        "region": "Netherlands",
+        "date": "2026-11-07"
+      },
+      {
+        "regionId": 2616,
+        "region": "Poland",
+        "date": "2026-11-01"
+      },
+      {
+        "regionId": 2704,
+        "region": "Vietnam",
+        "date": "2026-11-11"
+      },
+      {
+        "regionId": 2392,
+        "region": "Japan",
+        "date": "2026-11-11"
+      }
+    ],
+    "region": "US"
+  }
+]
